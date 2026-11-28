@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:00:27.237980+00:00",
+  "updatedAt": "2026-11-28T22:32:52.371659+00:00",
   "dateFrom": "2026-11-27",
   "dateTo": "2026-12-07",
   "competitions": [
@@ -60,7 +60,7 @@
     },
     {
       "id": 560652,
-      "status": "PAUSED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T15:00:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
@@ -97,14 +97,14 @@
           "away": 0
         },
         "fullTime": {
-          "home": 2,
+          "home": 3,
           "away": 0
         }
       }
     },
     {
       "id": 560655,
-      "status": "PAUSED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T15:00:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
@@ -142,13 +142,13 @@
         },
         "fullTime": {
           "home": 0,
-          "away": 2
+          "away": 4
         }
       }
     },
     {
       "id": 560653,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T17:30:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
@@ -181,12 +181,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         }
       }
     },
@@ -1294,7 +1294,7 @@
     },
     {
       "id": 564767,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T15:15:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -1327,18 +1327,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 4
         },
         "fullTime": {
-          "home": 1,
-          "away": 3
+          "home": 3,
+          "away": 4
         }
       }
     },
     {
       "id": 564759,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T17:30:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -1371,23 +1371,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 3
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 3
         }
       }
     },
     {
       "id": 564762,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T20:00:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 207113,
+        "name": "César Soto Grado",
+        "type": "REFEREE",
+        "nationality": "Spain"
+      },
       "competition": {
         "id": 2014,
         "name": "Primera Division",
@@ -1410,12 +1415,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       }
     },
@@ -2128,7 +2133,7 @@
     },
     {
       "id": 558513,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T14:00:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -2161,18 +2166,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         }
       }
     },
     {
       "id": 558514,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T17:00:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -2205,23 +2210,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       }
     },
     {
       "id": 558518,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T19:45:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 57842,
+        "name": "Giovanni Ayroldi",
+        "type": "REFEREE",
+        "nationality": "Italy"
+      },
       "competition": {
         "id": 2019,
         "name": "Serie A",
@@ -2244,12 +2254,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 0
         }
       }
     },
@@ -2923,7 +2933,7 @@
     },
     {
       "id": 565866,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T14:30:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
@@ -2960,14 +2970,14 @@
           "away": 0
         },
         "fullTime": {
-          "home": 4,
+          "home": 5,
           "away": 0
         }
       }
     },
     {
       "id": 565867,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T14:30:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
@@ -3004,14 +3014,14 @@
           "away": 1
         },
         "fullTime": {
-          "home": 0,
+          "home": 2,
           "away": 1
         }
       }
     },
     {
       "id": 565868,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T14:30:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
@@ -3048,14 +3058,14 @@
           "away": 0
         },
         "fullTime": {
-          "home": 5,
+          "home": 8,
           "away": 1
         }
       }
     },
     {
       "id": 565874,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T14:30:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
@@ -3099,7 +3109,7 @@
     },
     {
       "id": 565870,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T17:30:00Z",
       "matchday": 11,
       "stage": "REGULAR_SEASON",
@@ -3132,12 +3142,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         }
       }
     },
@@ -3655,7 +3665,7 @@
     },
     {
       "id": 559612,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T16:15:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
@@ -3688,23 +3698,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 5
         }
       }
     },
     {
       "id": 559617,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T19:45:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 57054,
+        "name": "Mathieu Vernice",
+        "type": "REFEREE",
+        "nationality": "France"
+      },
       "competition": {
         "id": 2015,
         "name": "Ligue 1",
@@ -3727,23 +3742,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       }
     },
     {
       "id": 559620,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T19:45:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 57062,
+        "name": "Aurélien Petit",
+        "type": "REFEREE",
+        "nationality": "France"
+      },
       "competition": {
         "id": 2015,
         "name": "Ligue 1",
@@ -3766,23 +3786,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 1
         }
       }
     },
     {
       "id": 559613,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T19:45:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 76682,
+        "name": "Geoffrey Kubler",
+        "type": "REFEREE",
+        "nationality": "France"
+      },
       "competition": {
         "id": 2015,
         "name": "Ligue 1",
@@ -3805,23 +3830,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 3
         }
       }
     },
     {
       "id": 559614,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T19:45:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 57088,
+        "name": "Bastien Dechepy",
+        "type": "REFEREE",
+        "nationality": "France"
+      },
       "competition": {
         "id": 2015,
         "name": "Ligue 1",
@@ -3844,12 +3874,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         }
       }
     },
@@ -4367,7 +4397,7 @@
     },
     {
       "id": 567357,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T15:30:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
@@ -4400,18 +4430,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
           "home": 0,
-          "away": 0
+          "away": 2
         }
       }
     },
     {
       "id": 567362,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T15:30:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
@@ -4444,8 +4474,8 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
           "home": 0,
@@ -4455,7 +4485,7 @@
     },
     {
       "id": 567364,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T18:00:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
@@ -4488,23 +4518,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       }
     },
     {
       "id": 567356,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-11-28T20:30:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 176741,
+        "name": "Claudio Pereira",
+        "type": "REFEREE",
+        "nationality": null
+      },
       "competition": {
         "id": 2017,
         "name": "Primeira Liga",
@@ -4527,12 +4562,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       }
     },
@@ -5089,7 +5124,7 @@
     },
     {
       "id": 558825,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T15:30:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -5122,18 +5157,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 0
         }
       }
     },
     {
       "id": 558826,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T17:45:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -5166,23 +5201,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 0
         }
       }
     },
     {
       "id": 558819,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-11-28T20:00:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 56910,
+        "name": "Martin van den Kerkhof",
+        "type": "REFEREE",
+        "nationality": "Netherlands"
+      },
       "competition": {
         "id": 2003,
         "name": "Eredivisie",
@@ -5205,12 +5245,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         }
       }
     },

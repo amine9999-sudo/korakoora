@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:00:27.237980+00:00",
+  "updatedAt": "2026-11-28T22:32:52.371659+00:00",
   "competitions": {
     "CL": {
       "name": "دوري أبطال أوروبا",
@@ -771,9 +771,9 @@
           "draw": 5,
           "lost": 2,
           "points": 20,
-          "goalsFor": 22,
+          "goalsFor": 24,
           "goalsAgainst": 11,
-          "goalDifference": 11
+          "goalDifference": 13
         },
         {
           "position": 6,
@@ -789,9 +789,9 @@
           "draw": 5,
           "lost": 2,
           "points": 20,
-          "goalsFor": 16,
+          "goalsFor": 17,
           "goalsAgainst": 9,
-          "goalDifference": 7
+          "goalDifference": 8
         },
         {
           "position": 7,
@@ -868,6 +868,24 @@
         {
           "position": 11,
           "team": {
+            "id": 58,
+            "name": "Aston Villa FC",
+            "shortName": "Aston Villa",
+            "tla": "AVL",
+            "crest": "https://crests.football-data.org/58.png"
+          },
+          "playedGames": 12,
+          "won": 3,
+          "draw": 6,
+          "lost": 3,
+          "points": 15,
+          "goalsFor": 16,
+          "goalsAgainst": 19,
+          "goalDifference": -3
+        },
+        {
+          "position": 12,
+          "team": {
             "id": 322,
             "name": "Hull City AFC",
             "shortName": "Hull City",
@@ -882,24 +900,6 @@
           "goalsFor": 13,
           "goalsAgainst": 11,
           "goalDifference": 2
-        },
-        {
-          "position": 12,
-          "team": {
-            "id": 58,
-            "name": "Aston Villa FC",
-            "shortName": "Aston Villa",
-            "tla": "AVL",
-            "crest": "https://crests.football-data.org/58.png"
-          },
-          "playedGames": 11,
-          "won": 3,
-          "draw": 5,
-          "lost": 3,
-          "points": 14,
-          "goalsFor": 14,
-          "goalsAgainst": 17,
-          "goalDifference": -3
         },
         {
           "position": 13,
@@ -940,6 +940,24 @@
         {
           "position": 15,
           "team": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "shortName": "Ipswich Town",
+            "tla": "IPS",
+            "crest": "https://crests.football-data.org/349.png"
+          },
+          "playedGames": 12,
+          "won": 3,
+          "draw": 3,
+          "lost": 6,
+          "points": 12,
+          "goalsFor": 17,
+          "goalsAgainst": 24,
+          "goalDifference": -7
+        },
+        {
+          "position": 16,
+          "team": {
             "id": 1076,
             "name": "Coventry City FC",
             "shortName": "Coventry City",
@@ -952,11 +970,11 @@
           "lost": 8,
           "points": 12,
           "goalsFor": 13,
-          "goalsAgainst": 23,
-          "goalDifference": -10
+          "goalsAgainst": 24,
+          "goalDifference": -11
         },
         {
-          "position": 16,
+          "position": 17,
           "team": {
             "id": 63,
             "name": "Fulham FC",
@@ -972,24 +990,6 @@
           "goalsFor": 11,
           "goalsAgainst": 13,
           "goalDifference": -2
-        },
-        {
-          "position": 17,
-          "team": {
-            "id": 349,
-            "name": "Ipswich Town FC",
-            "shortName": "Ipswich Town",
-            "tla": "IPS",
-            "crest": "https://crests.football-data.org/349.png"
-          },
-          "playedGames": 11,
-          "won": 3,
-          "draw": 2,
-          "lost": 6,
-          "points": 11,
-          "goalsFor": 15,
-          "goalsAgainst": 22,
-          "goalDifference": -7
         },
         {
           "position": 18,
@@ -1024,8 +1024,8 @@
           "lost": 6,
           "points": 8,
           "goalsFor": 14,
-          "goalsAgainst": 25,
-          "goalDifference": -11
+          "goalsAgainst": 27,
+          "goalDifference": -13
         },
         {
           "position": 20,
