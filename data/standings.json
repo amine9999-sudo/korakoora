@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:59:20.571864+00:00",
+  "updatedAt": "2026-12-05T10:31:00.217393+00:00",
   "competitions": {
     "CL": {
       "name": "دوري أبطال أوروبا",
@@ -600,7 +600,7 @@
             "id": 10233,
             "name": "Sabah FK",
             "shortName": "Sabah FK",
-            "tla": "SAB",
+            "tla": null,
             "crest": "https://crests.football-data.org/10233.png"
           },
           "playedGames": 5,
