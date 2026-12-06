@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:07:06.186119+00:00",
+  "updatedAt": "2026-12-06T09:17:50.713349+00:00",
   "dateFrom": "2026-12-05",
   "dateTo": "2026-12-15",
   "competitions": [
@@ -4475,7 +4475,7 @@
     },
     {
       "id": 567369,
-      "status": "FINISHED",
+      "status": "TIMED",
       "utcDate": "2026-12-05T15:30:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4508,18 +4508,18 @@
       },
       "score": {
         "halfTime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         },
         "fullTime": {
-          "home": 0,
-          "away": 4
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 567368,
-      "status": "FINISHED",
+      "status": "TIMED",
       "utcDate": "2026-12-05T18:00:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4552,18 +4552,18 @@
       },
       "score": {
         "halfTime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "fullTime": {
-          "home": 2,
-          "away": 2
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 567372,
-      "status": "FINISHED",
+      "status": "TIMED",
       "utcDate": "2026-12-05T20:30:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4596,12 +4596,12 @@
       },
       "score": {
         "halfTime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "fullTime": {
-          "home": 3,
-          "away": 2
+          "home": null,
+          "away": null
         }
       }
     },
@@ -5153,7 +5153,7 @@
     },
     {
       "id": 558816,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T15:30:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -5186,18 +5186,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       }
     },
     {
       "id": 558817,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T17:45:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -5230,18 +5230,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         }
       }
     },
     {
       "id": 558814,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T19:00:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -5274,18 +5274,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       }
     },
     {
       "id": 558813,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T20:00:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -5318,12 +5318,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
@@ -5334,7 +5334,12 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 43899,
+        "name": "Danny Makkelie",
+        "type": "REFEREE",
+        "nationality": "Netherlands"
+      },
       "competition": {
         "id": 2003,
         "name": "Eredivisie",
