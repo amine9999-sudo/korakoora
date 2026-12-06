@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:08:37.030452+00:00",
+  "updatedAt": "2026-12-06T01:07:06.186119+00:00",
   "competitions": {
     "CL": {
       "name": "دوري أبطال أوروبا",
@@ -712,13 +712,13 @@
             "tla": "MCI",
             "crest": "https://crests.football-data.org/65.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "won": 8,
-          "draw": 2,
+          "draw": 3,
           "lost": 3,
-          "points": 26,
-          "goalsFor": 26,
-          "goalsAgainst": 16,
+          "points": 27,
+          "goalsFor": 27,
+          "goalsAgainst": 17,
           "goalDifference": 10
         },
         {
@@ -778,6 +778,24 @@
         {
           "position": 6,
           "team": {
+            "id": 402,
+            "name": "Brentford FC",
+            "shortName": "Brentford",
+            "tla": "BRE",
+            "crest": "https://crests.football-data.org/402.png"
+          },
+          "playedGames": 14,
+          "won": 5,
+          "draw": 7,
+          "lost": 2,
+          "points": 22,
+          "goalsFor": 26,
+          "goalsAgainst": 13,
+          "goalDifference": 13
+        },
+        {
+          "position": 7,
+          "team": {
             "id": 61,
             "name": "Chelsea FC",
             "shortName": "Chelsea",
@@ -794,7 +812,7 @@
           "goalDifference": 3
         },
         {
-          "position": 7,
+          "position": 8,
           "team": {
             "id": 1044,
             "name": "AFC Bournemouth",
@@ -810,24 +828,6 @@
           "goalsFor": 20,
           "goalsAgainst": 17,
           "goalDifference": 3
-        },
-        {
-          "position": 8,
-          "team": {
-            "id": 402,
-            "name": "Brentford FC",
-            "shortName": "Brentford",
-            "tla": "BRE",
-            "crest": "https://crests.football-data.org/402.png"
-          },
-          "playedGames": 13,
-          "won": 5,
-          "draw": 6,
-          "lost": 2,
-          "points": 21,
-          "goalsFor": 25,
-          "goalsAgainst": 12,
-          "goalDifference": 13
         },
         {
           "position": 9,

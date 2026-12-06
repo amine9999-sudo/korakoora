@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T19:08:37.030452+00:00",
-  "dateFrom": "2026-12-04",
-  "dateTo": "2026-12-14",
+  "updatedAt": "2026-12-06T01:07:06.186119+00:00",
+  "dateFrom": "2026-12-05",
+  "dateTo": "2026-12-15",
   "competitions": [
     "CL",
     "PL",
@@ -12,7 +12,7 @@
     "PPL",
     "DED"
   ],
-  "count": 150,
+  "count": 144,
   "matches": [
     {
       "id": 575413,
@@ -938,7 +938,7 @@
     },
     {
       "id": 560680,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T17:30:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -982,7 +982,7 @@
     },
     {
       "id": 560677,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T20:00:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -1015,12 +1015,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       }
     },
@@ -1532,50 +1532,6 @@
       }
     },
     {
-      "id": 564770,
-      "status": "FINISHED",
-      "utcDate": "2026-12-04T20:00:00Z",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 206208,
-        "name": "Alejandro Hernández Hernández",
-        "type": "REFEREE",
-        "nationality": "Spain"
-      },
-      "competition": {
-        "id": 2014,
-        "name": "Primera Division",
-        "code": "PD",
-        "emblem": "https://crests.football-data.org/laliga.png"
-      },
-      "home": {
-        "id": 263,
-        "name": "Deportivo Alavés",
-        "shortName": "Alavés",
-        "tla": "ALA",
-        "crest": "https://crests.football-data.org/263.png"
-      },
-      "away": {
-        "id": 80,
-        "name": "RCD Espanyol de Barcelona",
-        "shortName": "Espanyol",
-        "tla": "ESP",
-        "crest": "https://crests.football-data.org/80.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 1,
-          "away": 1
-        },
-        "fullTime": {
-          "home": 2,
-          "away": 2
-        }
-      }
-    },
-    {
       "id": 564772,
       "status": "FINISHED",
       "utcDate": "2026-12-05T13:00:00Z",
@@ -1665,7 +1621,7 @@
     },
     {
       "id": 564776,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T17:30:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -1702,14 +1658,14 @@
           "away": 0
         },
         "fullTime": {
-          "home": 2,
-          "away": 0
+          "home": 3,
+          "away": 1
         }
       }
     },
     {
       "id": 564773,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T20:00:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -1742,12 +1698,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 1
         }
       }
     },
@@ -2381,50 +2337,6 @@
       }
     },
     {
-      "id": 558502,
-      "status": "FINISHED",
-      "utcDate": "2026-12-04T19:45:00Z",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 57868,
-        "name": "Matteo Marcenaro",
-        "type": "REFEREE",
-        "nationality": "Italy"
-      },
-      "competition": {
-        "id": 2019,
-        "name": "Serie A",
-        "code": "SA",
-        "emblem": "https://crests.football-data.org/c111.png"
-      },
-      "home": {
-        "id": 103,
-        "name": "Bologna FC 1909",
-        "shortName": "Bologna",
-        "tla": "BOL",
-        "crest": "https://crests.football-data.org/103.png"
-      },
-      "away": {
-        "id": 100,
-        "name": "AS Roma",
-        "shortName": "Roma",
-        "tla": "ROM",
-        "crest": "https://crests.football-data.org/100.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 1,
-          "away": 0
-        },
-        "fullTime": {
-          "home": 1,
-          "away": 0
-        }
-      }
-    },
-    {
       "id": 558507,
       "status": "FINISHED",
       "utcDate": "2026-12-05T14:00:00Z",
@@ -2514,7 +2426,7 @@
     },
     {
       "id": 558508,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T19:45:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -2547,12 +2459,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       }
     },
@@ -3181,50 +3093,6 @@
       }
     },
     {
-      "id": 565882,
-      "status": "FINISHED",
-      "utcDate": "2026-12-04T19:30:00Z",
-      "matchday": 12,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 57526,
-        "name": "Christian Dingert",
-        "type": "REFEREE",
-        "nationality": "Germany"
-      },
-      "competition": {
-        "id": 2002,
-        "name": "Bundesliga",
-        "code": "BL1",
-        "emblem": "https://crests.football-data.org/BL1.png"
-      },
-      "home": {
-        "id": 5,
-        "name": "FC Bayern München",
-        "shortName": "Bayern",
-        "tla": "FCB",
-        "crest": "https://crests.football-data.org/5.png"
-      },
-      "away": {
-        "id": 29,
-        "name": "SC Paderborn 07",
-        "shortName": "SC Paderborn",
-        "tla": "SCP",
-        "crest": "https://crests.football-data.org/29.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 1,
-          "away": 0
-        },
-        "fullTime": {
-          "home": 1,
-          "away": 0
-        }
-      }
-    },
-    {
       "id": 565875,
       "status": "FINISHED",
       "utcDate": "2026-12-05T14:30:00Z",
@@ -3446,7 +3314,7 @@
     },
     {
       "id": 565878,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T17:30:00Z",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
@@ -3918,50 +3786,6 @@
       }
     },
     {
-      "id": 559609,
-      "status": "FINISHED",
-      "utcDate": "2026-12-04T19:45:00Z",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 57054,
-        "name": "Mathieu Vernice",
-        "type": "REFEREE",
-        "nationality": "France"
-      },
-      "competition": {
-        "id": 2015,
-        "name": "Ligue 1",
-        "code": "FL1",
-        "emblem": "https://crests.football-data.org/FL1.png"
-      },
-      "home": {
-        "id": 511,
-        "name": "Toulouse FC",
-        "shortName": "Toulouse",
-        "tla": "TOU",
-        "crest": "https://crests.football-data.org/511.png"
-      },
-      "away": {
-        "id": 524,
-        "name": "Paris Saint-Germain FC",
-        "shortName": "PSG",
-        "tla": "PSG",
-        "crest": "https://crests.football-data.org/524.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 0,
-          "away": 2
-        },
-        "fullTime": {
-          "home": 0,
-          "away": 2
-        }
-      }
-    },
-    {
       "id": 559606,
       "status": "FINISHED",
       "utcDate": "2026-12-05T16:15:00Z",
@@ -4007,7 +3831,7 @@
     },
     {
       "id": 559604,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T19:45:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4040,18 +3864,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       }
     },
     {
       "id": 559605,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T19:45:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4084,18 +3908,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       }
     },
     {
       "id": 559610,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T19:45:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4128,18 +3952,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       }
     },
     {
       "id": 559611,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T19:45:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4172,12 +3996,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
@@ -4650,52 +4474,8 @@
       }
     },
     {
-      "id": 567365,
-      "status": "FINISHED",
-      "utcDate": "2026-12-04T20:15:00Z",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 37629,
-        "name": "Luís Godinho",
-        "type": "REFEREE",
-        "nationality": "Portugal"
-      },
-      "competition": {
-        "id": 2017,
-        "name": "Primeira Liga",
-        "code": "PPL",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "home": {
-        "id": 498,
-        "name": "Sporting Clube de Portugal",
-        "shortName": "Sporting CP",
-        "tla": "SPO",
-        "crest": "https://crests.football-data.org/498.png"
-      },
-      "away": {
-        "id": 5575,
-        "name": "CS Marítimo",
-        "shortName": "Marítimo",
-        "tla": "CSM",
-        "crest": "https://crests.football-data.org/5575.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 1,
-          "away": 2
-        },
-        "fullTime": {
-          "home": 3,
-          "away": 2
-        }
-      }
-    },
-    {
       "id": 567369,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T15:30:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4728,18 +4508,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 4
         }
       }
     },
     {
       "id": 567368,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T18:00:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4772,18 +4552,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         }
       }
     },
     {
       "id": 567372,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-05T20:30:00Z",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
@@ -4816,12 +4596,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         }
       }
     },
@@ -5372,52 +5152,8 @@
       }
     },
     {
-      "id": 558812,
-      "status": "FINISHED",
-      "utcDate": "2026-12-04T19:00:00Z",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 80090,
-        "name": "Marc Nagtegaal",
-        "type": "REFEREE",
-        "nationality": "Netherlands"
-      },
-      "competition": {
-        "id": 2003,
-        "name": "Eredivisie",
-        "code": "DED",
-        "emblem": "https://crests.football-data.org/ED.png"
-      },
-      "home": {
-        "id": 1912,
-        "name": "Telstar 1963",
-        "shortName": "Telstar",
-        "tla": "TEL",
-        "crest": "https://crests.football-data.org/1912.png"
-      },
-      "away": {
-        "id": 677,
-        "name": "FC Groningen",
-        "shortName": "Groningen",
-        "tla": "GRO",
-        "crest": "https://crests.football-data.org/677.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 0,
-          "away": 1
-        },
-        "fullTime": {
-          "home": 1,
-          "away": 1
-        }
-      }
-    },
-    {
       "id": 558816,
-      "status": "FINISHED",
+      "status": "TIMED",
       "utcDate": "2026-12-05T15:30:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -5450,18 +5186,18 @@
       },
       "score": {
         "halfTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "fullTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 558817,
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "utcDate": "2026-12-05T17:45:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -5494,18 +5230,18 @@
       },
       "score": {
         "halfTime": {
-          "home": 0,
-          "away": 3
+          "home": null,
+          "away": null
         },
         "fullTime": {
-          "home": 0,
-          "away": 3
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 558814,
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "utcDate": "2026-12-05T19:00:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -5542,8 +5278,8 @@
           "away": null
         },
         "fullTime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         }
       }
     },
