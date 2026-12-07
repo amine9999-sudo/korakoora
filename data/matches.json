@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:31:57.507087+00:00",
+  "updatedAt": "2026-12-07T09:33:21.210130+00:00",
   "dateFrom": "2026-12-06",
   "dateTo": "2026-12-16",
   "competitions": [
@@ -718,7 +718,7 @@
     },
     {
       "id": 560675,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-06T14:00:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -751,18 +751,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       }
     },
     {
       "id": 560681,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-06T14:00:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -795,18 +795,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         }
       }
     },
     {
       "id": 560672,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-06T16:30:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -839,12 +839,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       }
     },
@@ -1240,7 +1240,7 @@
     },
     {
       "id": 564768,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-06T13:00:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -1273,18 +1273,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         }
       }
     },
     {
       "id": 564775,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-06T15:15:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -1317,18 +1317,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       }
     },
     {
       "id": 564774,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-06T17:30:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -1361,18 +1361,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         }
       }
     },
     {
       "id": 564771,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-06T20:00:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -1405,12 +1405,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 5,
+          "away": 6
         }
       }
     },
