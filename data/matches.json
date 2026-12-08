@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:14:41.287731+00:00",
+  "updatedAt": "2026-12-08T22:01:11.910177+00:00",
   "dateFrom": "2026-12-07",
   "dateTo": "2026-12-17",
   "competitions": [
@@ -16,12 +16,17 @@
   "matches": [
     {
       "id": 575413,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-08T17:45:00Z",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 15680,
+        "name": "Irfan Peljto",
+        "type": "REFEREE",
+        "nationality": "Bosnia and Herzegovina"
+      },
       "competition": {
         "id": 2001,
         "name": "UEFA Champions League",
@@ -44,23 +49,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 2
         }
       }
     },
     {
       "id": 575414,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-08T17:45:00Z",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 57878,
+        "name": "Andrea Colombo",
+        "type": "REFEREE",
+        "nationality": "Italy"
+      },
       "competition": {
         "id": 2001,
         "name": "UEFA Champions League",
@@ -83,23 +93,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         }
       }
     },
     {
       "id": 575415,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 9374,
+        "name": "Clément Turpin",
+        "type": "REFEREE",
+        "nationality": "France"
+      },
       "competition": {
         "id": 2001,
         "name": "UEFA Champions League",
@@ -122,23 +137,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       }
     },
     {
       "id": 575416,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 206208,
+        "name": "Alejandro Hernández Hernández",
+        "type": "REFEREE",
+        "nationality": "Spain"
+      },
       "competition": {
         "id": 2001,
         "name": "UEFA Champions League",
@@ -161,23 +181,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       }
     },
     {
       "id": 575417,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 216862,
+        "name": "Goga Kikacheishvili",
+        "type": "REFEREE",
+        "nationality": "Georgia"
+      },
       "competition": {
         "id": 2001,
         "name": "UEFA Champions League",
@@ -200,23 +225,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 3
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 5
         }
       }
     },
     {
       "id": 575418,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 43878,
+        "name": "Felix Zwayer",
+        "type": "REFEREE",
+        "nationality": "Germany"
+      },
       "competition": {
         "id": 2001,
         "name": "UEFA Champions League",
@@ -239,23 +269,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       }
     },
     {
       "id": 575419,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 37278,
+        "name": "István Kovács",
+        "type": "REFEREE",
+        "nationality": "Romania"
+      },
       "competition": {
         "id": 2001,
         "name": "UEFA Champions League",
@@ -278,23 +313,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
     {
       "id": 575420,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-08T20:00:00Z",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11029,
+        "name": "Davide Massa",
+        "type": "REFEREE",
+        "nationality": "Italy"
+      },
       "competition": {
         "id": 2001,
         "name": "UEFA Champions League",
@@ -317,23 +357,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       }
     },
     {
       "id": 575421,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-08T20:00:00Z",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 31823,
+        "name": "Sandro Schärer",
+        "type": "REFEREE",
+        "nationality": "Switzerland"
+      },
       "competition": {
         "id": 2001,
         "name": "UEFA Champions League",
@@ -356,12 +401,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 3
         }
       }
     },
