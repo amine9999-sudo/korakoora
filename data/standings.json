@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:21:46.832275+00:00",
+  "updatedAt": "2026-12-13T03:10:01.359872+00:00",
   "competitions": {
     "CL": {
       "name": "دوري أبطال أوروبا",
@@ -712,13 +712,13 @@
             "tla": "MCI",
             "crest": "https://crests.football-data.org/65.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 8,
-          "draw": 3,
+          "draw": 4,
           "lost": 3,
-          "points": 27,
-          "goalsFor": 27,
-          "goalsAgainst": 17,
+          "points": 28,
+          "goalsFor": 30,
+          "goalsAgainst": 20,
           "goalDifference": 10
         },
         {
@@ -730,17 +730,35 @@
             "tla": "LIV",
             "crest": "https://crests.football-data.org/64.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 7,
-          "draw": 4,
+          "draw": 5,
           "lost": 3,
-          "points": 25,
+          "points": 26,
           "goalsFor": 21,
           "goalsAgainst": 15,
           "goalDifference": 6
         },
         {
           "position": 4,
+          "team": {
+            "id": 402,
+            "name": "Brentford FC",
+            "shortName": "Brentford",
+            "tla": "BRE",
+            "crest": "https://crests.football-data.org/402.png"
+          },
+          "playedGames": 15,
+          "won": 6,
+          "draw": 7,
+          "lost": 2,
+          "points": 25,
+          "goalsFor": 28,
+          "goalsAgainst": 13,
+          "goalDifference": 15
+        },
+        {
+          "position": 5,
           "team": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -758,7 +776,7 @@
           "goalDifference": 16
         },
         {
-          "position": 5,
+          "position": 6,
           "team": {
             "id": 341,
             "name": "Leeds United FC",
@@ -766,32 +784,14 @@
             "tla": "LEE",
             "crest": "https://crests.football-data.org/341.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 6,
-          "draw": 5,
+          "draw": 6,
           "lost": 3,
-          "points": 23,
+          "points": 24,
           "goalsFor": 19,
           "goalsAgainst": 12,
           "goalDifference": 7
-        },
-        {
-          "position": 6,
-          "team": {
-            "id": 402,
-            "name": "Brentford FC",
-            "shortName": "Brentford",
-            "tla": "BRE",
-            "crest": "https://crests.football-data.org/402.png"
-          },
-          "playedGames": 14,
-          "won": 5,
-          "draw": 7,
-          "lost": 2,
-          "points": 22,
-          "goalsFor": 26,
-          "goalsAgainst": 13,
-          "goalDifference": 13
         },
         {
           "position": 7,
@@ -802,13 +802,13 @@
             "tla": "CHE",
             "crest": "https://crests.football-data.org/61.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 7,
-          "draw": 1,
+          "draw": 2,
           "lost": 6,
-          "points": 22,
-          "goalsFor": 27,
-          "goalsAgainst": 24,
+          "points": 23,
+          "goalsFor": 30,
+          "goalsAgainst": 27,
           "goalDifference": 3
         },
         {
@@ -832,6 +832,24 @@
         {
           "position": 9,
           "team": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "shortName": "Newcastle",
+            "tla": "NEW",
+            "crest": "https://crests.football-data.org/67.png"
+          },
+          "playedGames": 15,
+          "won": 6,
+          "draw": 4,
+          "lost": 5,
+          "points": 22,
+          "goalsFor": 21,
+          "goalsAgainst": 20,
+          "goalDifference": 1
+        },
+        {
+          "position": 10,
+          "team": {
             "id": 322,
             "name": "Hull City AFC",
             "shortName": "Hull City",
@@ -848,7 +866,7 @@
           "goalDifference": 5
         },
         {
-          "position": 10,
+          "position": 11,
           "team": {
             "id": 73,
             "name": "Tottenham Hotspur FC",
@@ -866,7 +884,7 @@
           "goalDifference": 3
         },
         {
-          "position": 11,
+          "position": 12,
           "team": {
             "id": 58,
             "name": "Aston Villa FC",
@@ -881,24 +899,6 @@
           "points": 19,
           "goalsFor": 21,
           "goalsAgainst": 23,
-          "goalDifference": -2
-        },
-        {
-          "position": 12,
-          "team": {
-            "id": 67,
-            "name": "Newcastle United FC",
-            "shortName": "Newcastle",
-            "tla": "NEW",
-            "crest": "https://crests.football-data.org/67.png"
-          },
-          "playedGames": 14,
-          "won": 5,
-          "draw": 4,
-          "lost": 5,
-          "points": 19,
-          "goalsFor": 18,
-          "goalsAgainst": 20,
           "goalDifference": -2
         },
         {
@@ -964,35 +964,17 @@
             "tla": "FUL",
             "crest": "https://crests.football-data.org/63.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 2,
           "draw": 7,
-          "lost": 5,
+          "lost": 6,
           "points": 13,
           "goalsFor": 15,
-          "goalsAgainst": 18,
-          "goalDifference": -3
+          "goalsAgainst": 20,
+          "goalDifference": -5
         },
         {
           "position": 17,
-          "team": {
-            "id": 349,
-            "name": "Ipswich Town FC",
-            "shortName": "Ipswich Town",
-            "tla": "IPS",
-            "crest": "https://crests.football-data.org/349.png"
-          },
-          "playedGames": 14,
-          "won": 3,
-          "draw": 3,
-          "lost": 8,
-          "points": 12,
-          "goalsFor": 18,
-          "goalsAgainst": 28,
-          "goalDifference": -10
-        },
-        {
-          "position": 18,
           "team": {
             "id": 71,
             "name": "Sunderland AFC",
@@ -1008,6 +990,24 @@
           "goalsFor": 10,
           "goalsAgainst": 21,
           "goalDifference": -11
+        },
+        {
+          "position": 18,
+          "team": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "shortName": "Ipswich Town",
+            "tla": "IPS",
+            "crest": "https://crests.football-data.org/349.png"
+          },
+          "playedGames": 15,
+          "won": 3,
+          "draw": 3,
+          "lost": 9,
+          "points": 12,
+          "goalsFor": 18,
+          "goalsAgainst": 31,
+          "goalDifference": -13
         },
         {
           "position": 19,
