@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:10:01.359872+00:00",
+  "updatedAt": "2026-12-13T18:15:57.947297+00:00",
   "competitions": {
     "CL": {
       "name": "دوري أبطال أوروبا",
@@ -636,7 +636,7 @@
             "id": 10233,
             "name": "Sabah FK",
             "shortName": "Sabah FK",
-            "tla": "SAB",
+            "tla": null,
             "crest": "https://crests.football-data.org/10233.png"
           },
           "playedGames": 6,
@@ -694,14 +694,14 @@
             "tla": "ARS",
             "crest": "https://crests.football-data.org/57.png"
           },
-          "playedGames": 14,
-          "won": 9,
+          "playedGames": 15,
+          "won": 10,
           "draw": 4,
           "lost": 1,
-          "points": 31,
-          "goalsFor": 21,
-          "goalsAgainst": 11,
-          "goalDifference": 10
+          "points": 34,
+          "goalsFor": 25,
+          "goalsAgainst": 12,
+          "goalDifference": 13
         },
         {
           "position": 2,
@@ -724,6 +724,24 @@
         {
           "position": 3,
           "team": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "shortName": "Brighton Hove",
+            "tla": "BHA",
+            "crest": "https://crests.football-data.org/397.png"
+          },
+          "playedGames": 15,
+          "won": 8,
+          "draw": 3,
+          "lost": 4,
+          "points": 27,
+          "goalsFor": 28,
+          "goalsAgainst": 11,
+          "goalDifference": 17
+        },
+        {
+          "position": 4,
+          "team": {
             "id": 64,
             "name": "Liverpool FC",
             "shortName": "Liverpool",
@@ -740,7 +758,7 @@
           "goalDifference": 6
         },
         {
-          "position": 4,
+          "position": 5,
           "team": {
             "id": 402,
             "name": "Brentford FC",
@@ -756,24 +774,6 @@
           "goalsFor": 28,
           "goalsAgainst": 13,
           "goalDifference": 15
-        },
-        {
-          "position": 5,
-          "team": {
-            "id": 397,
-            "name": "Brighton & Hove Albion FC",
-            "shortName": "Brighton Hove",
-            "tla": "BHA",
-            "crest": "https://crests.football-data.org/397.png"
-          },
-          "playedGames": 14,
-          "won": 7,
-          "draw": 3,
-          "lost": 4,
-          "points": 24,
-          "goalsFor": 26,
-          "goalsAgainst": 10,
-          "goalDifference": 16
         },
         {
           "position": 6,
@@ -814,20 +814,20 @@
         {
           "position": 8,
           "team": {
-            "id": 1044,
-            "name": "AFC Bournemouth",
-            "shortName": "Bournemouth",
-            "tla": "BOU",
-            "crest": "https://crests.football-data.org/bournemouth.png"
+            "id": 58,
+            "name": "Aston Villa FC",
+            "shortName": "Aston Villa",
+            "tla": "AVL",
+            "crest": "https://crests.football-data.org/58.png"
           },
-          "playedGames": 14,
-          "won": 6,
-          "draw": 4,
-          "lost": 4,
+          "playedGames": 15,
+          "won": 5,
+          "draw": 7,
+          "lost": 3,
           "points": 22,
-          "goalsFor": 20,
-          "goalsAgainst": 17,
-          "goalDifference": 3
+          "goalsFor": 24,
+          "goalsAgainst": 23,
+          "goalDifference": 1
         },
         {
           "position": 9,
@@ -850,6 +850,24 @@
         {
           "position": 10,
           "team": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "shortName": "Bournemouth",
+            "tla": "BOU",
+            "crest": "https://crests.football-data.org/bournemouth.png"
+          },
+          "playedGames": 15,
+          "won": 6,
+          "draw": 4,
+          "lost": 5,
+          "points": 22,
+          "goalsFor": 21,
+          "goalsAgainst": 21,
+          "goalDifference": 0
+        },
+        {
+          "position": 11,
+          "team": {
             "id": 322,
             "name": "Hull City AFC",
             "shortName": "Hull City",
@@ -866,7 +884,7 @@
           "goalDifference": 5
         },
         {
-          "position": 11,
+          "position": 12,
           "team": {
             "id": 73,
             "name": "Tottenham Hotspur FC",
@@ -884,24 +902,6 @@
           "goalDifference": 3
         },
         {
-          "position": 12,
-          "team": {
-            "id": 58,
-            "name": "Aston Villa FC",
-            "shortName": "Aston Villa",
-            "tla": "AVL",
-            "crest": "https://crests.football-data.org/58.png"
-          },
-          "playedGames": 14,
-          "won": 4,
-          "draw": 7,
-          "lost": 3,
-          "points": 19,
-          "goalsFor": 21,
-          "goalsAgainst": 23,
-          "goalDifference": -2
-        },
-        {
           "position": 13,
           "team": {
             "id": 62,
@@ -910,35 +910,17 @@
             "tla": "EVE",
             "crest": "https://crests.football-data.org/62.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 4,
           "draw": 6,
-          "lost": 4,
+          "lost": 5,
           "points": 18,
-          "goalsFor": 16,
-          "goalsAgainst": 19,
-          "goalDifference": -3
+          "goalsFor": 17,
+          "goalsAgainst": 21,
+          "goalDifference": -4
         },
         {
           "position": 14,
-          "team": {
-            "id": 1076,
-            "name": "Coventry City FC",
-            "shortName": "Coventry City",
-            "tla": "COV",
-            "crest": "https://crests.football-data.org/1076.png"
-          },
-          "playedGames": 14,
-          "won": 5,
-          "draw": 0,
-          "lost": 9,
-          "points": 15,
-          "goalsFor": 16,
-          "goalsAgainst": 27,
-          "goalDifference": -11
-        },
-        {
-          "position": 15,
           "team": {
             "id": 351,
             "name": "Nottingham Forest FC",
@@ -946,14 +928,32 @@
             "tla": "NOT",
             "crest": "https://crests.football-data.org/351.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 3,
-          "draw": 5,
+          "draw": 6,
           "lost": 6,
-          "points": 14,
-          "goalsFor": 13,
-          "goalsAgainst": 18,
+          "points": 15,
+          "goalsFor": 15,
+          "goalsAgainst": 20,
           "goalDifference": -5
+        },
+        {
+          "position": 15,
+          "team": {
+            "id": 1076,
+            "name": "Coventry City FC",
+            "shortName": "Coventry City",
+            "tla": "COV",
+            "crest": "https://crests.football-data.org/1076.png"
+          },
+          "playedGames": 15,
+          "won": 5,
+          "draw": 0,
+          "lost": 10,
+          "points": 15,
+          "goalsFor": 16,
+          "goalsAgainst": 30,
+          "goalDifference": -14
         },
         {
           "position": 16,
@@ -982,13 +982,13 @@
             "tla": "SUN",
             "crest": "https://crests.football-data.org/71.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 3,
-          "draw": 3,
+          "draw": 4,
           "lost": 8,
-          "points": 12,
-          "goalsFor": 10,
-          "goalsAgainst": 21,
+          "points": 13,
+          "goalsFor": 12,
+          "goalsAgainst": 23,
           "goalDifference": -11
         },
         {
