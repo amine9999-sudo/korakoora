@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:15:57.947297+00:00",
+  "updatedAt": "2026-12-14T08:08:52.340866+00:00",
   "competitions": {
     "CL": {
       "name": "دوري أبطال أوروبا",
@@ -636,7 +636,7 @@
             "id": 10233,
             "name": "Sabah FK",
             "shortName": "Sabah FK",
-            "tla": null,
+            "tla": "SAB",
             "crest": "https://crests.football-data.org/10233.png"
           },
           "playedGames": 6,
@@ -825,9 +825,9 @@
           "draw": 7,
           "lost": 3,
           "points": 22,
-          "goalsFor": 24,
+          "goalsFor": 27,
           "goalsAgainst": 23,
-          "goalDifference": 1
+          "goalDifference": 4
         },
         {
           "position": 9,
@@ -952,8 +952,8 @@
           "lost": 10,
           "points": 15,
           "goalsFor": 16,
-          "goalsAgainst": 30,
-          "goalDifference": -14
+          "goalsAgainst": 33,
+          "goalDifference": -17
         },
         {
           "position": 16,
@@ -1018,14 +1018,14 @@
             "tla": "MUN",
             "crest": "https://crests.football-data.org/66.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "won": 2,
           "draw": 5,
-          "lost": 7,
+          "lost": 8,
           "points": 11,
-          "goalsFor": 18,
-          "goalsAgainst": 30,
-          "goalDifference": -12
+          "goalsFor": 19,
+          "goalsAgainst": 32,
+          "goalDifference": -13
         },
         {
           "position": 20,
@@ -1036,14 +1036,14 @@
             "tla": "CRY",
             "crest": "https://crests.football-data.org/354.png"
           },
-          "playedGames": 14,
-          "won": 2,
+          "playedGames": 15,
+          "won": 3,
           "draw": 2,
           "lost": 10,
-          "points": 8,
-          "goalsFor": 18,
-          "goalsAgainst": 35,
-          "goalDifference": -17
+          "points": 11,
+          "goalsFor": 20,
+          "goalsAgainst": 36,
+          "goalDifference": -16
         }
       ]
     }
