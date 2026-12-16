@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T05:31:03.929016+00:00",
-  "dateFrom": "2026-12-14",
-  "dateTo": "2026-12-24",
+  "updatedAt": "2026-12-16T02:00:12.589015+00:00",
+  "dateFrom": "2026-12-15",
+  "dateTo": "2026-12-25",
   "competitions": [
     "CL",
     "PL",
@@ -12,52 +12,8 @@
     "PPL",
     "DED"
   ],
-  "count": 62,
+  "count": 57,
   "matches": [
-    {
-      "id": 560684,
-      "status": "FINISHED",
-      "utcDate": "2026-12-14T20:00:00Z",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 11378,
-        "name": "Tony Harrington",
-        "type": "REFEREE",
-        "nationality": "England"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "home": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "shortName": "Hull City",
-        "tla": "HUL",
-        "crest": "https://crests.football-data.org/322.png"
-      },
-      "away": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "shortName": "Tottenham",
-        "tla": "TOT",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 2,
-          "away": 0
-        },
-        "fullTime": {
-          "home": 2,
-          "away": 0
-        }
-      }
-    },
     {
       "id": 560695,
       "status": "TIMED",
@@ -449,50 +405,6 @@
       }
     },
     {
-      "id": 564778,
-      "status": "TIMED",
-      "utcDate": "2026-12-14T20:00:00Z",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 207113,
-        "name": "César Soto Grado",
-        "type": "REFEREE",
-        "nationality": "Spain"
-      },
-      "competition": {
-        "id": 2014,
-        "name": "Primera Division",
-        "code": "PD",
-        "emblem": "https://crests.football-data.org/laliga.png"
-      },
-      "home": {
-        "id": 80,
-        "name": "RCD Espanyol de Barcelona",
-        "shortName": "Espanyol",
-        "tla": "ESP",
-        "crest": "https://crests.football-data.org/80.png"
-      },
-      "away": {
-        "id": 558,
-        "name": "RC Celta de Vigo",
-        "shortName": "Celta",
-        "tla": "CEL",
-        "crest": "https://crests.football-data.org/558.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": null,
-          "away": null
-        },
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
       "id": 564797,
       "status": "TIMED",
       "utcDate": "2026-12-19T13:00:00Z",
@@ -870,94 +782,6 @@
         "shortName": "Real Betis",
         "tla": "BET",
         "crest": "https://crests.football-data.org/90.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": null,
-          "away": null
-        },
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 558497,
-      "status": "TIMED",
-      "utcDate": "2026-12-14T17:30:00Z",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 11002,
-        "name": "Luca Pairetto",
-        "type": "REFEREE",
-        "nationality": "Italy"
-      },
-      "competition": {
-        "id": 2019,
-        "name": "Serie A",
-        "code": "SA",
-        "emblem": "https://crests.football-data.org/c111.png"
-      },
-      "home": {
-        "id": 102,
-        "name": "Atalanta BC",
-        "shortName": "Atalanta",
-        "tla": "ATA",
-        "crest": "https://crests.football-data.org/102.png"
-      },
-      "away": {
-        "id": 107,
-        "name": "Genoa CFC",
-        "shortName": "Genoa",
-        "tla": "GEN",
-        "crest": "https://crests.football-data.org/107.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": null,
-          "away": null
-        },
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 558496,
-      "status": "TIMED",
-      "utcDate": "2026-12-14T19:45:00Z",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 57762,
-        "name": "Matteo Marchetti",
-        "type": "REFEREE",
-        "nationality": "Italy"
-      },
-      "competition": {
-        "id": 2019,
-        "name": "Serie A",
-        "code": "SA",
-        "emblem": "https://crests.football-data.org/c111.png"
-      },
-      "home": {
-        "id": 109,
-        "name": "Juventus FC",
-        "shortName": "Juventus",
-        "tla": "JUV",
-        "crest": "https://crests.football-data.org/109.png"
-      },
-      "away": {
-        "id": 5911,
-        "name": "AC Monza",
-        "shortName": "Monza",
-        "tla": "MON",
-        "crest": "https://crests.football-data.org/5911.png"
       },
       "score": {
         "halfTime": {
@@ -1699,50 +1523,6 @@
         "shortName": "M'gladbach",
         "tla": "BMG",
         "crest": "https://crests.football-data.org/18.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": null,
-          "away": null
-        },
-        "fullTime": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "id": 567381,
-      "status": "TIMED",
-      "utcDate": "2026-12-14T20:15:00Z",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 98928,
-        "name": "David Silva",
-        "type": "REFEREE",
-        "nationality": "Portugal"
-      },
-      "competition": {
-        "id": 2017,
-        "name": "Primeira Liga",
-        "code": "PPL",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "home": {
-        "id": 1903,
-        "name": "Sport Lisboa e Benfica",
-        "shortName": "SL Benfica",
-        "tla": "BEN",
-        "crest": "https://crests.football-data.org/1903.png"
-      },
-      "away": {
-        "id": 5613,
-        "name": "Sporting Clube de Braga",
-        "shortName": "Braga",
-        "tla": "SCB",
-        "crest": "https://crests.football-data.org/5613.png"
       },
       "score": {
         "halfTime": {
