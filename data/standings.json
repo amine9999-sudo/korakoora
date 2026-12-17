@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:40:48.882689+00:00",
+  "updatedAt": "2026-12-17T09:23:04.537545+00:00",
   "competitions": {
     "CL": {
       "name": "دوري أبطال أوروبا",
@@ -681,7 +681,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 15,
+        "currentMatchday": 16,
         "winner": null
       },
       "table": [
