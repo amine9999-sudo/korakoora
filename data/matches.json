@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:38:15.907626+00:00",
+  "updatedAt": "2026-12-18T20:57:33.371550+00:00",
   "dateFrom": "2026-12-17",
   "dateTo": "2026-12-27",
   "competitions": [
@@ -1186,7 +1186,7 @@
     },
     {
       "id": 558482,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-18T17:30:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
@@ -1219,23 +1219,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 6
         }
       }
     },
     {
       "id": 558486,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-18T19:45:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 206189,
+        "name": "Juan Luca Sacchi",
+        "type": "REFEREE",
+        "nationality": "Italy"
+      },
       "competition": {
         "id": 2019,
         "name": "Serie A",
@@ -1258,12 +1263,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         }
       }
     },
@@ -1581,12 +1586,17 @@
     },
     {
       "id": 565894,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-18T19:30:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 57527,
+        "name": "Timo Gerach",
+        "type": "REFEREE",
+        "nationality": "Germany"
+      },
       "competition": {
         "id": 2002,
         "name": "Bundesliga",
@@ -1609,12 +1619,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       }
     },
@@ -2322,12 +2332,17 @@
     },
     {
       "id": 558794,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-18T19:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 81350,
+        "name": "Alex Bos",
+        "type": "REFEREE",
+        "nationality": "Netherlands"
+      },
       "competition": {
         "id": 2003,
         "name": "Eredivisie",
@@ -2350,12 +2365,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         }
       }
     },
