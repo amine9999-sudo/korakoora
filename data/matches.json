@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:04:41.636430+00:00",
+  "updatedAt": "2026-12-19T23:18:25.431364+00:00",
   "dateFrom": "2026-12-18",
   "dateTo": "2026-12-28",
   "competitions": [
@@ -953,7 +953,7 @@
     },
     {
       "id": 564793,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-19T20:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
@@ -986,12 +986,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         }
       }
     },
@@ -2027,7 +2027,7 @@
     },
     {
       "id": 567388,
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "utcDate": "2026-12-19T18:00:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -2060,12 +2060,12 @@
       },
       "score": {
         "halfTime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "fullTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         }
       }
     },
@@ -2544,7 +2544,7 @@
     },
     {
       "id": 558794,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-18T19:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
@@ -2577,12 +2577,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         }
       }
     },
@@ -2676,7 +2676,7 @@
     },
     {
       "id": 558799,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-19T20:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
@@ -2709,12 +2709,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
