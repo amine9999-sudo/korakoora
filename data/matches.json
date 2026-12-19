@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T20:57:33.371550+00:00",
-  "dateFrom": "2026-12-17",
-  "dateTo": "2026-12-27",
+  "updatedAt": "2026-12-19T00:15:58.968323+00:00",
+  "dateFrom": "2026-12-18",
+  "dateTo": "2026-12-28",
   "competitions": [
     "CL",
     "PL",
@@ -12,7 +12,7 @@
     "PPL",
     "DED"
   ],
-  "count": 68,
+  "count": 71,
   "matches": [
     {
       "id": 560695,
@@ -1230,7 +1230,7 @@
     },
     {
       "id": 558486,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-12-18T19:45:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
@@ -1267,8 +1267,8 @@
           "away": 3
         },
         "fullTime": {
-          "home": 0,
-          "away": 3
+          "home": 1,
+          "away": 5
         }
       }
     },
@@ -1586,7 +1586,7 @@
     },
     {
       "id": 565894,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-12-18T19:30:00Z",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
@@ -1623,7 +1623,7 @@
           "away": 0
         },
         "fullTime": {
-          "home": 1,
+          "home": 2,
           "away": 0
         }
       }
@@ -2318,6 +2318,123 @@
         "shortName": "Amadora",
         "tla": "AMA",
         "crest": "https://crests.football-data.org/9136.png"
+      },
+      "score": {
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 567399,
+      "status": "TIMED",
+      "utcDate": "2026-12-28T18:00:00Z",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2017,
+        "name": "Primeira Liga",
+        "code": "PPL",
+        "emblem": "https://crests.football-data.org/PPL.png"
+      },
+      "home": {
+        "id": 5575,
+        "name": "CS Marítimo",
+        "shortName": "Marítimo",
+        "tla": "CSM",
+        "crest": "https://crests.football-data.org/5575.png"
+      },
+      "away": {
+        "id": 5613,
+        "name": "Sporting Clube de Braga",
+        "shortName": "Braga",
+        "tla": "SCB",
+        "crest": "https://crests.football-data.org/5613.png"
+      },
+      "score": {
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 567398,
+      "status": "TIMED",
+      "utcDate": "2026-12-28T18:45:00Z",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2017,
+        "name": "Primeira Liga",
+        "code": "PPL",
+        "emblem": "https://crests.football-data.org/PPL.png"
+      },
+      "home": {
+        "id": 5533,
+        "name": "Gil Vicente FC",
+        "shortName": "Gil Vicente",
+        "tla": "GIL",
+        "crest": "https://crests.football-data.org/5533.png"
+      },
+      "away": {
+        "id": 712,
+        "name": "FC Arouca",
+        "shortName": "Arouca",
+        "tla": "FCA",
+        "crest": "https://crests.football-data.org/712.png"
+      },
+      "score": {
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 567394,
+      "status": "TIMED",
+      "utcDate": "2026-12-28T20:45:00Z",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2017,
+        "name": "Primeira Liga",
+        "code": "PPL",
+        "emblem": "https://crests.football-data.org/PPL.png"
+      },
+      "home": {
+        "id": 503,
+        "name": "FC Porto",
+        "shortName": "Porto",
+        "tla": "FCP",
+        "crest": "https://crests.football-data.org/503.png"
+      },
+      "away": {
+        "id": 5529,
+        "name": "CD Nacional",
+        "shortName": "CD Nacional",
+        "tla": "CDN",
+        "crest": "https://crests.football-data.org/5529.png"
       },
       "score": {
         "halfTime": {
