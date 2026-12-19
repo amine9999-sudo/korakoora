@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:36:55.295745+00:00",
+  "updatedAt": "2026-12-19T11:38:40.202383+00:00",
   "dateFrom": "2026-12-18",
   "dateTo": "2026-12-28",
   "competitions": [
@@ -21,7 +21,12 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11620,
+        "name": "Thomas Bramall",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -801,7 +806,12 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 207113,
+        "name": "César Soto Grado",
+        "type": "REFEREE",
+        "nationality": "Spain"
+      },
       "competition": {
         "id": 2014,
         "name": "Primera Division",
@@ -1186,7 +1196,7 @@
     },
     {
       "id": 558482,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-18T17:30:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
@@ -1219,18 +1229,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 6
         }
       }
     },
     {
       "id": 558486,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-18T19:45:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
@@ -1263,12 +1273,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 5
         }
       }
     },
