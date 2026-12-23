@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T21:15:31.779156+00:00",
-  "dateFrom": "2026-12-21",
-  "dateTo": "2026-12-31",
+  "updatedAt": "2026-12-23T01:35:08.720029+00:00",
+  "dateFrom": "2026-12-22",
+  "dateTo": "2027-01-01",
   "competitions": [
     "CL",
     "PL",
@@ -12,52 +12,8 @@
     "PPL",
     "DED"
   ],
-  "count": 33,
+  "count": 30,
   "matches": [
-    {
-      "id": 560701,
-      "status": "FINISHED",
-      "utcDate": "2026-12-21T20:00:00Z",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 11327,
-        "name": "John Brooks",
-        "type": "REFEREE",
-        "nationality": "England"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "home": {
-        "id": 61,
-        "name": "Chelsea FC",
-        "shortName": "Chelsea",
-        "tla": "CHE",
-        "crest": "https://crests.football-data.org/61.png"
-      },
-      "away": {
-        "id": 58,
-        "name": "Aston Villa FC",
-        "shortName": "Aston Villa",
-        "tla": "AVL",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 0,
-          "away": 2
-        },
-        "fullTime": {
-          "home": 0,
-          "away": 2
-        }
-      }
-    },
     {
       "id": 560702,
       "status": "TIMED",
@@ -839,134 +795,41 @@
       }
     },
     {
-      "id": 564788,
-      "status": "FINISHED",
-      "utcDate": "2026-12-21T20:00:00Z",
-      "matchday": 17,
+      "id": 560724,
+      "status": "TIMED",
+      "utcDate": "2027-01-01T20:00:00Z",
+      "matchday": 19,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": {
-        "id": 206211,
-        "name": "Jesús Gil Manzano",
-        "type": "REFEREE",
-        "nationality": "Spain"
-      },
+      "referee": null,
       "competition": {
-        "id": 2014,
-        "name": "Primera Division",
-        "code": "PD",
-        "emblem": "https://crests.football-data.org/laliga.png"
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "emblem": "https://crests.football-data.org/PL.png"
       },
       "home": {
-        "id": 77,
-        "name": "Athletic Club",
-        "shortName": "Athletic",
-        "tla": "ATH",
-        "crest": "https://crests.football-data.org/77.png"
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
       },
       "away": {
-        "id": 90,
-        "name": "Real Betis Balompié",
-        "shortName": "Real Betis",
-        "tla": "BET",
-        "crest": "https://crests.football-data.org/90.png"
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
       },
       "score": {
         "halfTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "fullTime": {
-          "home": 2,
-          "away": 1
-        }
-      }
-    },
-    {
-      "id": 567383,
-      "status": "FINISHED",
-      "utcDate": "2026-12-21T18:45:00Z",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 37629,
-        "name": "Luís Godinho",
-        "type": "REFEREE",
-        "nationality": "Portugal"
-      },
-      "competition": {
-        "id": 2017,
-        "name": "Primeira Liga",
-        "code": "PPL",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "home": {
-        "id": 496,
-        "name": "Rio Ave FC",
-        "shortName": "Rio Ave",
-        "tla": "RIO",
-        "crest": "https://crests.football-data.org/496.png"
-      },
-      "away": {
-        "id": 1903,
-        "name": "Sport Lisboa e Benfica",
-        "shortName": "SL Benfica",
-        "tla": "BEN",
-        "crest": "https://crests.football-data.org/1903.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 1,
-          "away": 2
-        },
-        "fullTime": {
-          "home": 2,
-          "away": 5
-        }
-      }
-    },
-    {
-      "id": 567387,
-      "status": "FINISHED",
-      "utcDate": "2026-12-21T20:45:00Z",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 40158,
-        "name": "Miguel Nogueira",
-        "type": "REFEREE",
-        "nationality": "Portugal"
-      },
-      "competition": {
-        "id": 2017,
-        "name": "Primeira Liga",
-        "code": "PPL",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "home": {
-        "id": 5531,
-        "name": "FC Famalicão",
-        "shortName": "Famalicão",
-        "tla": "FAM",
-        "crest": "https://crests.football-data.org/5531.png"
-      },
-      "away": {
-        "id": 503,
-        "name": "FC Porto",
-        "shortName": "Porto",
-        "tla": "FCP",
-        "crest": "https://crests.football-data.org/503.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 1,
-          "away": 3
-        },
-        "fullTime": {
-          "home": 3,
-          "away": 4
+          "home": null,
+          "away": null
         }
       }
     },
@@ -1016,7 +879,7 @@
     },
     {
       "id": 567385,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-12-22T20:45:00Z",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
@@ -1049,12 +912,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": 1,
-          "away": 0
+          "home": 3,
+          "away": 1
         }
       }
     },
