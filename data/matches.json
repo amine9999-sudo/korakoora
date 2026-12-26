@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:35:05.301007+00:00",
+  "updatedAt": "2026-12-26T23:26:27.730339+00:00",
   "dateFrom": "2026-12-25",
   "dateTo": "2027-01-04",
   "competitions": [
@@ -280,7 +280,7 @@
     },
     {
       "id": 560707,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-26T20:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
@@ -313,12 +313,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       }
     },
