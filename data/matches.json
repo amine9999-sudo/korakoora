@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T21:27:24.959911+00:00",
-  "dateFrom": "2026-12-24",
-  "dateTo": "2027-01-03",
+  "updatedAt": "2026-12-26T01:34:01.071171+00:00",
+  "dateFrom": "2026-12-25",
+  "dateTo": "2027-01-04",
   "competitions": [
     "CL",
     "PL",
@@ -12,7 +12,7 @@
     "PPL",
     "DED"
   ],
-  "count": 68,
+  "count": 70,
   "matches": [
     {
       "id": 560702,
@@ -1536,6 +1536,45 @@
       }
     },
     {
+      "id": 564803,
+      "status": "TIMED",
+      "utcDate": "2027-01-04T20:00:00Z",
+      "matchday": 18,
+      "stage": "REGULAR_SEASON",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "tla": "BET",
+        "crest": "https://crests.football-data.org/90.png"
+      },
+      "away": {
+        "id": 263,
+        "name": "Deportivo Alavés",
+        "shortName": "Alavés",
+        "tla": "ALA",
+        "crest": "https://crests.football-data.org/263.png"
+      },
+      "score": {
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 558473,
       "status": "TIMED",
       "utcDate": "2027-01-02T11:30:00Z",
@@ -2654,6 +2693,50 @@
         "shortName": "Rio Ave",
         "tla": "RIO",
         "crest": "https://crests.football-data.org/496.png"
+      },
+      "score": {
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 567348,
+      "status": "TIMED",
+      "utcDate": "2027-01-04T20:15:00Z",
+      "matchday": 11,
+      "stage": "REGULAR_SEASON",
+      "venue": null,
+      "referee": {
+        "id": 126906,
+        "name": "José Bessa",
+        "type": "REFEREE",
+        "nationality": "Portugal"
+      },
+      "competition": {
+        "id": 2017,
+        "name": "Primeira Liga",
+        "code": "PPL",
+        "emblem": "https://crests.football-data.org/PPL.png"
+      },
+      "home": {
+        "id": 582,
+        "name": "GD Estoril Praia",
+        "shortName": "Estoril Praia",
+        "tla": "EST",
+        "crest": "https://crests.football-data.org/582.png"
+      },
+      "away": {
+        "id": 5575,
+        "name": "CS Marítimo",
+        "shortName": "Marítimo",
+        "tla": "CSM",
+        "crest": "https://crests.football-data.org/5575.png"
       },
       "score": {
         "halfTime": {
