@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:18:25.107368+00:00",
+  "updatedAt": "2026-12-26T15:06:13.365555+00:00",
   "dateFrom": "2026-12-25",
   "dateTo": "2027-01-04",
   "competitions": [
@@ -16,12 +16,17 @@
   "matches": [
     {
       "id": 560702,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-26T12:30:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11446,
+        "name": "Robert Jones",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -44,23 +49,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         }
       }
     },
     {
       "id": 560705,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-26T15:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11378,
+        "name": "Tony Harrington",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -87,19 +97,24 @@
           "away": null
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
     {
       "id": 560708,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-26T15:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 214210,
+        "name": "Thomas Kirk",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -126,19 +141,24 @@
           "away": null
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
     {
       "id": 560709,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-26T15:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 213813,
+        "name": "Sam Barrott",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -165,19 +185,24 @@
           "away": null
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
     {
       "id": 560711,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-26T15:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11327,
+        "name": "John Brooks",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -204,8 +229,8 @@
           "away": null
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
