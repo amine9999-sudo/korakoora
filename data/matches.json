@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:50:25.732792+00:00",
+  "updatedAt": "2026-12-27T21:16:36.687068+00:00",
   "dateFrom": "2026-12-26",
   "dateTo": "2027-01-05",
   "competitions": [
@@ -324,7 +324,7 @@
     },
     {
       "id": 560706,
-      "status": "FINISHED",
+      "status": "TIMED",
       "utcDate": "2026-12-27T14:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
@@ -357,18 +357,18 @@
       },
       "score": {
         "halfTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "fullTime": {
-          "home": 1,
-          "away": 3
+          "home": null,
+          "away": null
         }
       }
     },
     {
       "id": 560703,
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "utcDate": "2026-12-27T16:30:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
@@ -405,8 +405,8 @@
           "away": null
         },
         "fullTime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         }
       }
     },
@@ -417,7 +417,12 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11520,
+        "name": "Paul Tierney",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -2674,7 +2679,7 @@
     },
     {
       "id": 567395,
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utcDate": "2026-12-27T15:30:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
@@ -2711,7 +2716,7 @@
           "away": 0
         },
         "fullTime": {
-          "home": 1,
+          "home": 4,
           "away": 0
         }
       }
