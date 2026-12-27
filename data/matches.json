@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:54:47.846049+00:00",
+  "updatedAt": "2026-12-27T16:50:25.732792+00:00",
   "dateFrom": "2026-12-26",
   "dateTo": "2027-01-05",
   "competitions": [
@@ -324,12 +324,17 @@
     },
     {
       "id": 560706,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-27T14:00:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 210717,
+        "name": "Farai Hallam",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -352,23 +357,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 3
         }
       }
     },
     {
       "id": 560703,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-27T16:30:00Z",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11423,
+        "name": "Andy Madley",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -395,8 +405,8 @@
           "away": null
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
@@ -2664,12 +2674,17 @@
     },
     {
       "id": 567395,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-27T15:30:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 40158,
+        "name": "Miguel Nogueira",
+        "type": "REFEREE",
+        "nationality": "Portugal"
+      },
       "competition": {
         "id": 2017,
         "name": "Primeira Liga",
@@ -2692,12 +2707,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       }
     },
