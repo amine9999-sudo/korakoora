@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:33:38.719759+00:00",
+  "updatedAt": "2026-12-29T18:36:41.460455+00:00",
   "dateFrom": "2026-12-28",
   "dateTo": "2027-01-07",
   "competitions": [
@@ -21,7 +21,12 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11620,
+        "name": "Thomas Bramall",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -60,7 +65,12 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 23568,
+        "name": "Jarred Gillett",
+        "type": "REFEREE",
+        "nationality": "Australia"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -99,7 +109,12 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11443,
+        "name": "Chris Kavanagh",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -2844,7 +2859,12 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 37629,
+        "name": "Luís Godinho",
+        "type": "REFEREE",
+        "nationality": "Portugal"
+      },
       "competition": {
         "id": 2017,
         "name": "Primeira Liga",
