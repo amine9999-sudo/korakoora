@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:27:58.481998+00:00",
+  "updatedAt": "2026-12-30T21:36:38.331614+00:00",
   "dateFrom": "2026-12-29",
   "dateTo": "2027-01-08",
   "competitions": [
@@ -148,12 +148,17 @@
     },
     {
       "id": 560712,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-30T19:30:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11585,
+        "name": "Craig Pawson",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -176,23 +181,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       }
     },
     {
       "id": 560713,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-30T19:30:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 14701,
+        "name": "Joshua Smith",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -215,23 +225,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 3
         }
       }
     },
     {
       "id": 560715,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-30T19:30:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11430,
+        "name": "Simon Hooper",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -254,23 +269,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         }
       }
     },
     {
       "id": 560717,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-30T19:30:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11494,
+        "name": "Stuart Attwell",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -293,23 +313,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         }
       }
     },
     {
       "id": 560721,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-30T19:30:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 113767,
+        "name": "Andrew Kitchen",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -332,23 +357,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       }
     },
     {
       "id": 560714,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-30T20:15:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11423,
+        "name": "Andy Madley",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -371,23 +401,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       }
     },
     {
       "id": 560718,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-30T20:15:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 11469,
+        "name": "Darren England",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
@@ -410,12 +445,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       }
     },
@@ -2888,12 +2923,17 @@
     },
     {
       "id": 567400,
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utcDate": "2026-12-30T20:15:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 176741,
+        "name": "Claudio Pereira",
+        "type": "REFEREE",
+        "nationality": null
+      },
       "competition": {
         "id": 2017,
         "name": "Primeira Liga",
@@ -2916,12 +2956,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       }
     },
