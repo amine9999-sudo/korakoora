@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T18:36:41.460455+00:00",
-  "dateFrom": "2026-12-28",
-  "dateTo": "2027-01-07",
+  "updatedAt": "2026-12-30T00:13:44.056143+00:00",
+  "dateFrom": "2026-12-29",
+  "dateTo": "2027-01-08",
   "competitions": [
     "CL",
     "PL",
@@ -16,7 +16,7 @@
   "matches": [
     {
       "id": 560716,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-29T19:30:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
@@ -49,18 +49,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 5
         }
       }
     },
     {
       "id": 560719,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-29T19:30:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
@@ -93,18 +93,18 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       }
     },
     {
       "id": 560720,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-29T20:15:00Z",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
@@ -137,12 +137,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       }
     },
@@ -1590,6 +1590,45 @@
       }
     },
     {
+      "id": 564809,
+      "status": "TIMED",
+      "utcDate": "2027-01-08T20:00:00Z",
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2014,
+        "name": "Primera Division",
+        "code": "PD",
+        "emblem": "https://crests.football-data.org/laliga.png"
+      },
+      "home": {
+        "id": 285,
+        "name": "Elche CF",
+        "shortName": "Elche",
+        "tla": "ELC",
+        "crest": "https://crests.football-data.org/285.png"
+      },
+      "away": {
+        "id": 82,
+        "name": "Getafe CF",
+        "shortName": "Getafe",
+        "tla": "GET",
+        "crest": "https://crests.football-data.org/82.png"
+      },
+      "score": {
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 558473,
       "status": "TIMED",
       "utcDate": "2027-01-02T11:30:00Z",
@@ -2370,6 +2409,45 @@
       }
     },
     {
+      "id": 565908,
+      "status": "TIMED",
+      "utcDate": "2027-01-08T19:30:00Z",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "Dortmund",
+        "tla": "BVB",
+        "crest": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 15,
+        "name": "1. FSV Mainz 05",
+        "shortName": "Mainz",
+        "tla": "M05",
+        "crest": "https://crests.football-data.org/15.png"
+      },
+      "score": {
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
       "id": 559587,
       "status": "TIMED",
       "utcDate": "2027-01-02T16:00:00Z",
@@ -2721,140 +2799,8 @@
       }
     },
     {
-      "id": 567399,
-      "status": "FINISHED",
-      "utcDate": "2026-12-28T18:00:00Z",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 242513,
-        "name": "Miguel Fonseca",
-        "type": "REFEREE",
-        "nationality": "Portugal"
-      },
-      "competition": {
-        "id": 2017,
-        "name": "Primeira Liga",
-        "code": "PPL",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "home": {
-        "id": 5575,
-        "name": "CS Marítimo",
-        "shortName": "Marítimo",
-        "tla": "CSM",
-        "crest": "https://crests.football-data.org/5575.png"
-      },
-      "away": {
-        "id": 5613,
-        "name": "Sporting Clube de Braga",
-        "shortName": "Braga",
-        "tla": "SCB",
-        "crest": "https://crests.football-data.org/5613.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 0,
-          "away": 0
-        },
-        "fullTime": {
-          "home": 0,
-          "away": 2
-        }
-      }
-    },
-    {
-      "id": 567398,
-      "status": "FINISHED",
-      "utcDate": "2026-12-28T18:45:00Z",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 220577,
-        "name": "João Gonçalves",
-        "type": "REFEREE",
-        "nationality": "Portugal"
-      },
-      "competition": {
-        "id": 2017,
-        "name": "Primeira Liga",
-        "code": "PPL",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "home": {
-        "id": 5533,
-        "name": "Gil Vicente FC",
-        "shortName": "Gil Vicente",
-        "tla": "GIL",
-        "crest": "https://crests.football-data.org/5533.png"
-      },
-      "away": {
-        "id": 712,
-        "name": "FC Arouca",
-        "shortName": "Arouca",
-        "tla": "FCA",
-        "crest": "https://crests.football-data.org/712.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 1,
-          "away": 1
-        },
-        "fullTime": {
-          "home": 1,
-          "away": 1
-        }
-      }
-    },
-    {
-      "id": 567394,
-      "status": "FINISHED",
-      "utcDate": "2026-12-28T20:45:00Z",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "venue": null,
-      "referee": {
-        "id": 38806,
-        "name": "João Pinheiro",
-        "type": "REFEREE",
-        "nationality": "Portugal"
-      },
-      "competition": {
-        "id": 2017,
-        "name": "Primeira Liga",
-        "code": "PPL",
-        "emblem": "https://crests.football-data.org/PPL.png"
-      },
-      "home": {
-        "id": 503,
-        "name": "FC Porto",
-        "shortName": "Porto",
-        "tla": "FCP",
-        "crest": "https://crests.football-data.org/503.png"
-      },
-      "away": {
-        "id": 5529,
-        "name": "CD Nacional",
-        "shortName": "CD Nacional",
-        "tla": "CDN",
-        "crest": "https://crests.football-data.org/5529.png"
-      },
-      "score": {
-        "halfTime": {
-          "home": 2,
-          "away": 1
-        },
-        "fullTime": {
-          "home": 3,
-          "away": 1
-        }
-      }
-    },
-    {
       "id": 567393,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-29T18:45:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
@@ -2887,23 +2833,28 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         }
       }
     },
     {
       "id": 567397,
-      "status": "TIMED",
+      "status": "FINISHED",
       "utcDate": "2026-12-29T20:45:00Z",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 37812,
+        "name": "Fábio Veríssimo",
+        "type": "REFEREE",
+        "nationality": "Portugal"
+      },
       "competition": {
         "id": 2017,
         "name": "Primeira Liga",
@@ -2926,12 +2877,12 @@
       },
       "score": {
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         }
       }
     },
@@ -3123,6 +3074,45 @@
         "shortName": "Marítimo",
         "tla": "CSM",
         "crest": "https://crests.football-data.org/5575.png"
+      },
+      "score": {
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 558791,
+      "status": "TIMED",
+      "utcDate": "2027-01-08T19:00:00Z",
+      "matchday": 18,
+      "stage": "REGULAR_SEASON",
+      "venue": null,
+      "referee": null,
+      "competition": {
+        "id": 2003,
+        "name": "Eredivisie",
+        "code": "DED",
+        "emblem": "https://crests.football-data.org/ED.png"
+      },
+      "home": {
+        "id": 666,
+        "name": "FC Twente '65",
+        "shortName": "Twente",
+        "tla": "TWE",
+        "crest": "https://crests.football-data.org/666.png"
+      },
+      "away": {
+        "id": 1920,
+        "name": "Fortuna Sittard",
+        "shortName": "Sittard",
+        "tla": "SIT",
+        "crest": "https://crests.football-data.org/1920.png"
       },
       "score": {
         "halfTime": {
