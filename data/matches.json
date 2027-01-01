@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:21:51.016204+00:00",
+  "updatedAt": "2027-01-01T20:16:57.846611+00:00",
   "dateFrom": "2026-12-31",
   "dateTo": "2027-01-10",
   "competitions": [
@@ -21,7 +21,12 @@
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "venue": null,
-      "referee": null,
+      "referee": {
+        "id": 210717,
+        "name": "Farai Hallam",
+        "type": "REFEREE",
+        "nationality": "England"
+      },
       "competition": {
         "id": 2021,
         "name": "Premier League",
