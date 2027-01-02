@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:16:57.846611+00:00",
+  "updatedAt": "2027-01-02T01:27:44.628628+00:00",
   "competitions": {
     "CL": {
       "name": "دوري أبطال أوروبا",
@@ -636,7 +636,7 @@
             "id": 10233,
             "name": "Sabah FK",
             "shortName": "Sabah FK",
-            "tla": "SAB",
+            "tla": null,
             "crest": "https://crests.football-data.org/10233.png"
           },
           "playedGames": 6,
@@ -742,6 +742,24 @@
         {
           "position": 4,
           "team": {
+            "id": 341,
+            "name": "Leeds United FC",
+            "shortName": "Leeds United",
+            "tla": "LEE",
+            "crest": "https://crests.football-data.org/341.png"
+          },
+          "playedGames": 19,
+          "won": 9,
+          "draw": 6,
+          "lost": 4,
+          "points": 33,
+          "goalsFor": 30,
+          "goalsAgainst": 15,
+          "goalDifference": 15
+        },
+        {
+          "position": 5,
+          "team": {
             "id": 64,
             "name": "Liverpool FC",
             "shortName": "Liverpool",
@@ -756,24 +774,6 @@
           "goalsFor": 29,
           "goalsAgainst": 19,
           "goalDifference": 10
-        },
-        {
-          "position": 5,
-          "team": {
-            "id": 341,
-            "name": "Leeds United FC",
-            "shortName": "Leeds United",
-            "tla": "LEE",
-            "crest": "https://crests.football-data.org/341.png"
-          },
-          "playedGames": 19,
-          "won": 8,
-          "draw": 7,
-          "lost": 4,
-          "points": 31,
-          "goalsFor": 27,
-          "goalsAgainst": 14,
-          "goalDifference": 13
         },
         {
           "position": 6,
@@ -904,24 +904,6 @@
         {
           "position": 13,
           "team": {
-            "id": 62,
-            "name": "Everton FC",
-            "shortName": "Everton",
-            "tla": "EVE",
-            "crest": "https://crests.football-data.org/62.png"
-          },
-          "playedGames": 19,
-          "won": 4,
-          "draw": 8,
-          "lost": 7,
-          "points": 20,
-          "goalsFor": 18,
-          "goalsAgainst": 25,
-          "goalDifference": -7
-        },
-        {
-          "position": 14,
-          "team": {
             "id": 351,
             "name": "Nottingham Forest FC",
             "shortName": "Nottingham",
@@ -936,6 +918,24 @@
           "goalsFor": 19,
           "goalsAgainst": 25,
           "goalDifference": -6
+        },
+        {
+          "position": 14,
+          "team": {
+            "id": 62,
+            "name": "Everton FC",
+            "shortName": "Everton",
+            "tla": "EVE",
+            "crest": "https://crests.football-data.org/62.png"
+          },
+          "playedGames": 19,
+          "won": 4,
+          "draw": 7,
+          "lost": 8,
+          "points": 19,
+          "goalsFor": 19,
+          "goalsAgainst": 28,
+          "goalDifference": -9
         },
         {
           "position": 15,
